@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <title>Kontaktformular</title>
+
+    <meta charset="utf-8">
+    <link href="../index.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <form action="formular.php" class="formular">                   <!--Link zum lokalen Server-->
+        
+        
+    <div class="title">
+        <h1>Formular</h1>
+    <div class="navbar">
+        <a href="../index.html#xerjoff"><strong>Xerjoff</strong></a>
+        <a href="../index.html#initio"><strong>Initio</strong></a>
+        <a href="../index.html#lattafa"><strong>Lattafa</strong></a>
+    <div class="dropdown">
+        <button class="dropbtn">Über Mich</button>
+        <div class="dropdown-content">                                                          <!--Dropdown Elemente im div. Beinhaltet meinen Lebenslauf, Impressum und Bild-->
+            <a href="../Lebenslauf/Lebenslauf_Dany_El-Ali.pdf">Lebenslauf</a>
+            <a href="../Impressum/Impressum.html">Impressum</a>
+            <a href="../Kontakt/Kontakt.html">Kontakt</a>
+            <a href="../Journal/Journal.pdf">Journal</a>
+        </div>
+    </div>
+    </div>
+   </div>
+
+        <fieldset class="fieldset">
+            <legend>Adresse</legend>
+            <p>Anrede* <br/>
+
+                <input type="radio" name="genre" value="maennlich"/> Männlich
+
+                <input type="radio" name="genre" value="weiblich"/> Weiblich
+
+                <input type="radio" name="genre" value="Anderes"/> Anderes
+            </p>
+
+            <p>Vorname* <br/>
+                <input type="text" name="vorname" required />
+            </p>
+
+            <p>Nachname* <br/>
+                <input type="text" name="nachname" required />
+            </p>
+
+            <p>Strasse* <br/>
+                <input type="text" name="strasse" required />
+            </p>
+
+            <p>PLZ/Ort* <br/>
+                <input type="text" name="plz" required />
+                <input type="text" name="ort" required />
+            </p>
+
+            <p>Land* <br/>
+            <select name="countries">
+                <option value="Auswahl">Wählen Sie ihr Land aus</option>
+                <option value="Schweiz">Schweiz</option>
+                <option value="Deutschland">Deutschland</option>
+                <option value="Frankreich">Frankreich</option>
+            </select>
+            </p>
+        </fieldset>
+        <fieldset class="fieldset">
+            <legend>Kontakt</legend>
+
+            <p>Telefon* <br/>
+                <input type="text" name="telefon" required />
+            </p>
+
+            <p>Email* <br/>
+                <input type="email" name="email" required />
+            </p>
+
+            <p>URL <br/>
+                <input type="url" name="url"  />
+            </p>
+
+        </fieldset>
+        <fieldset class="fieldset">
+            <legend>Bewertung</legend>
+
+            <p>Note <br/>
+            <input type="radio" name="note" value="6"> 6
+            <input type="radio" name="note" value="5"> 5
+            <input type="radio" name="note" value="4"> 4
+            <input type="radio" name="note" value="3"> 3
+            <input type="radio" name="note" value="2"> 2
+            <input type="radio" name="note" value="1"> 1
+            </p>                                            <!--Keine ernste Frage-->
+
+            <p>Bemerkungen</p>
+
+            <textarea name="bewertung" cols="20">Wie finden Sie meine Website?</textarea>
+        </fieldset>
+        <fieldset class="fieldset">
+            <input type="submit" name="submit" value="Senden" />
+            <input type="reset" name="delete" value="Löschen" />
+        </fieldset>
+    </form>
+</body>
+</html>

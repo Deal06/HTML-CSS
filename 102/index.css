@@ -1,0 +1,282 @@
+/*margin und padding fuer alle elemente*/
+* {
+    padding: 0;
+    margin: 0;
+}
+
+/*title section*/
+.title {
+    text-align: center;
+    color: green;
+    background-color: lightgreen;
+}
+
+/*navbar section*/
+.navbar {
+    background-color: lightgreen;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    font-size: 100%;
+}
+
+/*fuer alle links in der navbar*/
+.navbar a {
+    display: block;
+    color: green;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-style: italic;
+}
+
+/*wenn man mit der maus auf die links der nav geht*/
+.navbar a:hover {
+    text-decoration: underline;
+    background-color: rgb(84, 222, 84);
+}
+
+h1, h3 {
+    text-align: center;
+}
+
+h3 {
+    font-size: 18.27px;
+}
+
+h1 {
+    color: green;
+    font-style: italic;
+    font-size: 32px;
+}
+
+h4 {
+    font-size: 16px;
+}
+
+img {
+    width: 300px;
+    height: auto;
+}
+
+
+/*fuer alle texte der parfuemmarken*/
+.torino_21 p, .erba_pura p, .alexandira2 p, .Oud p, .paragon p, .side_effect p, .asad p, .confession p, .sehr p{
+    text-align: justify;
+    padding: 2.5%;
+    background-color: lightgreen;
+    max-width: 300px;
+}
+
+p {
+    font-size: 112.5%;
+}
+
+
+/*alle parfuemmarken div*/
+.xerjoff, .initio, .lattafa {
+    display: flex;
+    justify-content: space-between;
+    margin: 5%;
+}
+
+
+/*footer section*/
+.footer {
+    background-color: lightgreen;
+    justify-content: space-around;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+/*alle links im footer*/
+.footer a {
+    color: green;
+    text-decoration: none;
+}
+
+
+/*pseudoselector fuer die links im footer*/
+.footer a:hover {
+    text-decoration: underline;
+}
+
+
+/*texte und links im footer*/
+.parfumerie h4, .parfumerie a, .kontakt {
+    color: green;
+    margin: 1%;
+    padding: 1%;
+}
+
+/*navbar dropdown*/
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    background-color: lightgreen;
+    color: green;
+    padding: 14px 16px;
+    font-size: 100%;
+    border: none;
+    cursor: pointer;
+    font-style: italic;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: rgb(84, 222, 84);
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown:hover .dropbtn {
+    background-color: rgb(84, 222, 84);
+}
+
+.dropbtn:hover {
+    text-decoration: underline;
+}
+
+/*fuer alle parfum texte*/
+.torino_21, .erba_pura, .alexandira2, .Oud, .paragon, .side_effect, .asad, .confession, .sehr {
+    border: 1px solid black;
+    background-color: lightgreen;
+    box-shadow: 0 0 15px green;
+    border-radius: 15px; 
+}
+
+
+/*fuer alle bilder der parfums*/
+.torino_21 img, .erba_pura img, .alexandira2 img, .Oud img, .paragon img, .side_effect img, .asad img, .confession img, .sehr img {
+    padding: 10px;
+}
+
+
+/*fuer die IDs von xerjoff und initio*/
+#xerjoff img, #initio img {
+    width: 100px;
+    height: auto;
+}
+
+
+/*fuer das bild in der ID lattafa*/
+#lattafa img {
+    height: 70px;
+    width: auto;
+}
+
+.dropdown-content a img {
+    width: 300px;
+    height: auto;
+}
+
+
+/*fuer das fieldset im kontaktformular*/
+.fieldset {
+    border-color: lightgreen;
+    margin-left: 5px;
+}
+
+
+.text {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.kntk {
+    text-align: center;
+    border: 1px solid lightgreen;
+}
+
+.info {
+    color: green;
+}
+
+.xer img {
+    width: 300px;
+    height: auto;
+}
+
+.xer p, .init p, .lat p {
+    margin: 3%;
+    text-align: center;
+}
+
+.init, .xer, .lat {
+    float: left;
+    box-shadow: 0 0 15px green;
+    border-radius: 15px;
+}
+
+.init img {
+    width: 300px;
+    height: auto;
+}
+
+.init {
+    float: left;
+    border: 1px solid black;
+    background-color: lightgreen;
+    padding: 10px;
+    margin-top: 2%;
+    margin-left: 80px;
+}
+
+.lat {
+    float: left;
+    border: 1px solid black;
+    background-color: lightgreen;
+    padding: 10px;
+    margin-top: 2%;
+    margin-left: 80px;
+}
+
+.xer {
+    border: 1px solid black;
+    background-color: lightgreen;
+    padding: 10px;
+    margin-top: 2%;
+    margin-left: 4%;
+}
+
+.xer p, .init p {
+    text-align: justify;
+    max-width: 300px;
+}
+
+.lat p {
+    text-align: justify;
+    max-width: 350px;
+}
+
+.lat img {
+    width: 350px;
+    height: auto;
+}
+
+#xerjoff {
+    margin-top: 20px;
+}
